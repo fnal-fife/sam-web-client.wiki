@@ -48,7 +48,7 @@
 -   \[\[Station tar/merge file retrieval\]\]
 -   \[\[New metadata for IF experiments\]\]
 -   \[\[Updated dimensions syntax\]\]
--   [[samweb wiki]]
+-   [[sam web wiki]]
 -   \[\[Experiment deployment status\]\]
 
 ## Documentation Pages
