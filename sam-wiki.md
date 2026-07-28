@@ -16,9 +16,9 @@ Basic information on using the samweb interface. If new to computing at
 Fermilab, please examine: [FIFE —Welcome New Computing
 Users](https://cdcvs.fnal.gov/redmine/projects/fife/wiki/Welcome_New_Computing_Users)
 
--   \[\[User Guide for SAM\|SAM Users Guide\]\] (Full detailed user
+-   \[\[User Guide for SAM\]\] (Full detailed user
     guide for all SAM functions)
--   \[\[SAMLite Guide\|SAM for Users Guide (SAM4Users/SAMLite)\]\] (SAM
+-   \[\[SAMLite Guide\]\] (SAM
     for User level analysis)
 
 # \[\[Advanced Usage of SAM\]\]
