@@ -1,7 +1,6 @@
 # End User Documentation
 
--   [User Guide for
-    SAM](https://cdcvs.fnal.gov/redmine/projects/sam/wiki/User_Guide_for_SAM)
+-   [[User Guide for SAM]]
 -   \[\[sam_web_client Command Reference\]\]
 -   [ifdh command line
     reference](/redmine/projects/ifdhc/wiki/Ifdh_commands)
