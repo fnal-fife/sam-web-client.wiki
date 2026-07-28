@@ -5,7 +5,7 @@
 -   \[\[sam_web_client Command Reference\]\]
 -   [ifdh command line
     reference](/redmine/projects/ifdhc/wiki/Ifdh_commands)
--   [dimension syntax](/redmine/projects/sam-web/wiki/Dimension_Syntax)
+-   [Dimension_Syntax]
 -   \[\[outline for Introduction to SAM\]\]
 
 # Internal/Developer Documentation
@@ -48,7 +48,7 @@
 -   \[\[Station tar/merge file retrieval\]\]
 -   \[\[New metadata for IF experiments\]\]
 -   \[\[Updated dimensions syntax\]\]
--   [SAMWEB WIKI](https://cdcvs.fnal.gov/redmine/projects/sam-web/wiki)
+-   [[sam web wiki]]
 -   \[\[Experiment deployment status\]\]
 
 ## Documentation Pages
