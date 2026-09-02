@@ -18,7 +18,7 @@ The operator can be left out, which implies “=”.
 
 The list of dimension names for these predicates can be obtained by
 looking at  
-http://samweb.fnal.gov:8480/sam/EXPERIMENT/api/files/list/dimensions  
+https://samEXPERIMENT.fnal.gov:8483/sam/EXPERIMENT/api/files/list/dimensions  
 with EXPERIMENT replaced by your experiment name (i.e. “nova”, “mu2e”,
 “minerva”, etc.).
 
