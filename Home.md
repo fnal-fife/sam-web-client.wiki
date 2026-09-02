@@ -4,7 +4,7 @@
 -   \[\[sam_web_client Command Reference\]\]
 -   [ifdh command line
     reference](/redmine/projects/ifdhc/wiki/Ifdh_commands)
--   [Dimension_Syntax]
+-   [Dimension Syntax]
 -   \[\[outline for Introduction to SAM\]\]
 
 # Internal/Developer Documentation
